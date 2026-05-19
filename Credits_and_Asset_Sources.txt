@@ -1,0 +1,16 @@
+Asset Credits
+
+1. Environment / Ruins Assets (Ruins Constructor PBR)
+Source: https://assetstore.unity.com/packages/3d/environments/ruins-constructor-pbr-64940
+Author: ice_screen
+License: Single Entity
+Used for: Scene 2 ancient courtyard environment
+
+
+2. Unity Starter Assets / Third Person Controller
+Source: Unity Asset Store / Unity Technologies
+Used for: player movement and camera control
+
+3. Unity Particular
+Source: Unity Asset Store / Unity Technologies
+Used for: Scene 2 Particular Effect
